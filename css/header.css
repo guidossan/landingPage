@@ -1,0 +1,17 @@
+
+input[type="checkbox"]:checked ~ nav {
+  /* nav é posicionado absolutamente em relação ao header
+   (seu ancestral posicionado mais próximo devido ao position:
+    relative no header) */
+  display: block;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: var(--background-tertiary-color);
+  padding: 16px 0;
+}
+nav {
+  display: none;
+}
+

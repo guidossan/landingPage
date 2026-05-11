@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Jornada viagens uma agencia apaixonada por criar viagens inesqueciveis"/>
+
+    <meta name="og:title" content="Jornada Viagens">
+    <meta name="og:description" content="Jornada viagens uma agencia apaixonada por criar viagens inesqueciveis"/>
+    <meta name="og:image" content="img/hero.jpg">
+    <meta name="og:url" content="https://jornadaviagens.com">
+    <meta name="og:type" content="website">
+
+    <title>Jornada Viagens</title>
+    <link rel="icon" type="xml/svg" href="img/favicon.svg" />
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <header
+      class="bg-[var(--background-tertiary-color)] flex flex-row justify-between items-start p-[32px_48px] lg:p-[32px_120px] relative"
+    >
+      <a
+        class="w-[68px] h-[64px] inline-block lg:w-[260px] lg:h-[64px]"
+        href="index.html"
+        alt="bussola jornada viagens icon"
+      >
+        <img
+          class="block lg:hidden"
+          src="img/Logo-provisória-branca.png"
+          alt="bussola jornada viagens icon"
+        />
+        <img
+          class="hidden lg:block"
+          src="img/Logo-jornada-branca.png"
+          alt="jornada viagens text"
+        />
+      </a>
+      <div class="md:mt-0">
+        <label for="menu" class="md:hidden">
+          <img class="mt-[24px]" src="img/menu.png" alt="menu icon" />
+        </label>
+        <input type="checkbox" id="menu" hidden />
+        <nav class="hidden md:block">
+          <ul class="list-none font-['Montserrat'] font-[var(--menu-text-weight)] md:flex md:justify-between md:items-center md:w-[467px] md:p-0">
+            <li class="tex-[var(--text-secundary-color)] m-[16px_0] md:m-0">
+              <a class="no-underline text-[var(--text-secundary-color)] font-[var(--menu-text-weight)] text-[24px] lg:hover:text-var(--button-primary-color)" href="blog.html" target="_blank">Blog</a>
+            </li>
+            <li class="tex-[var(--text-secundary-color)] m-[16px_0] md:m-0">
+              <a class="no-underline text-[var(--text-secundary-color)] font-[var(--menu-text-weight)] text-[24px] lg:hover:text-var(--button-primary-color)" href="pacotes-de-viagens.html" target="_blank">Pacotes de viagem</a>
+            </li>
+            <li class="tex-[var(--text-secundary-color)] m-[16px_0] md:m-0">
+              <a class="no-underline text-[var(--text-secundary-color)] font-[var(--menu-text-weight)] text-[24px] lg:hover:text-var(--button-primary-color)" href="contato.html" target="_blank">Contato</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <section id="ofertas-da-semana">
+      <div
+        class="w-full h-[400px] md:h-[620px] bg-[url('../img/hero.jpg')] md:bg-[url('../img/hero-tablet.jpg')] lg:bg-[url('../img/hero-desktop.jpg')] bg-cover bg-center bg-no-repeat"
+      ></div>
+      <h2
+        class="p-[88px_24px] md:p-[88px_60px] lg:p-[88px_120px] xl:p-[88px_160px] m-0 font-normal text-xl md:text-[32px] text-center leading-[1.5]"
+      >
+        Somos uma agência apaixonada por criar viagens inesquecíveis. Do destino
+        à seleção das atividades, cuidamos de todos os detalhes para que você
+        aproveite ao máximo cada momento da sua jornada!
+      </h2>
+    </section>
+    <div id="ofertas-da-semana-div">
+      <div >
+        <h2 class="text-[32px] font-[var(--titles-weight)]  m-0 text-center md:text-[32px]">Ofertas da semana</h2>
+        <hr class="w-[120px] h-[4px] bg-[var(--button-secundary-color)] border-none m-[16px_auto_32px]">
+      </div>
+      <div class="flex flex-col items-center gap-[24px] md:flex-row md:flex-wrap md:justify-center md:px-[60px] xl:px-[350px]">
+        <!-- Cards de ofertas da semana -->
+         <article class=" w-[312px] h-[288px] lg:w-[588px] lg:h-[302px] bg-[url('../img/bg-card-tokio.jpg')] bg-cover bg-center bg-no-repeat text-center text-[var(--text-secundary-color)] py-[24px] px-[16px] rounded-[16px]">
+          <header>
+            <p class="text-[20px] font-normal">HOTEL+AÉREO</p>
+            <h3 class="text-[40px] font-bold mt-[8px]">Japão </h3>
+            <span class="text-[32px] font-bold mt-[24px] mb-[2px] inline-block">R$4.000</span>
+          </header>
+          <footer>
+            <a href="#" class="inline-block w-[280px] h-[64px] text-[var(--text-secundary-color)] bg-[var(--button-secundary-color)] text-[20px] rounded-[16px] leading-[64px]">Ver detalhes</a>
+          </footer>
+         </article> 
+     
+        <!-- Cards de ofertas da semana -->
+         <article class=" w-[312px] h-[288px] lg:w-[588px] lg:h-[302px] bg-[url('../img/bg-card-sanandreas.jpg')] bg-cover bg-center bg-no-repeat text-center text-[var(--text-secundary-color)] py-[24px] px-[16px] rounded-[16px]">
+          <header>
+            <p class="text-[20px] font-normal">HOTEL+AÉREO</p>
+            <h3 class="text-[40px] font-bold mt-[8px]">Sam Andreas </h3>
+            <span class="text-[32px] font-bold mt-[24px] mb-[2px] inline-block">R$3.000</span>
+          </header>
+          <footer>
+            <a href="#" class="inline-block w-[280px] h-[64px] text-[var(--text-secundary-color)] bg-[var(--button-secundary-color)] text-[20px] rounded-[16px] leading-[64px]">Ver detalhes</a>
+          </footer>
+         </article> 
+    
+        <!-- Cards de ofertas da semana -->
+         <article class="w-[312px] h-[288px] lg:w-[588px] lg:h-[302px] bg-[url('../img/bg-card-paraiba.jpg')] bg-cover bg-center bg-no-repeat text-center text-[var(--text-secundary-color)] py-[24px] px-[16px] rounded-[16px]">
+          <header>
+            <p class="text-[20px] font-normal">HOTEL+AÉREO</p>
+            <h3 class="text-[40px] font-bold mt-[8px]">Paraíba </h3>
+            <span class="text-[32px] font-bold mt-[24px] mb-[2px] inline-block">R$1.200</span>
+          </header>
+          <footer>
+            <a href="#" class="inline-block w-[280px] h-[64px] text-[var(--text-secundary-color)] bg-[var(--button-secundary-color)] text-[20px] rounded-[16px] leading-[64px]">Ver detalhes</a>
+          </footer>
+         </article> 
+    
+        <!-- Cards de ofertas da semana -->
+         <article class=" w-[312px] h-[288px] lg:w-[588px] lg:h-[302px] bg-[url('../img/bg-card-manuas.jpg')] bg-cover bg-center bg-no-repeat text-center text-[var(--text-secundary-color)] py-[24px] px-[16px] rounded-[16px]">
+          <header>
+            <p class="text-[20px] font-normal">HOTEL+AÉREO</p>
+            <h3 class="text-[40px] font-bold mt-[8px]">Manuas </h3>
+            <span class="text-[32px] font-bold mt-[24px] mb-[2px] inline-block">R$1.600</span>
+          </header>
+          <footer>
+            <a href="#" class="inline-block w-[280px] h-[64px] text-[var(--text-secundary-color)] bg-[var(--button-secundary-color)] text-[20px] rounded-[16px] leading-[64px]">Ver detalhes</a>
+          </footer>
+         </article> 
+      </div>
+    </section>
+    <section id="categorias">
+      <div class="mt-[88px] md:mt-[104px]">
+        <h2 class="text-[32px] font-[var(--titles-weight)]  m-0 text-center md:text-[32px]">Busque por Categoria</h2>
+        <hr class="w-[120px] h-[4px] bg-[var(--button-secundary-color)] border-none m-[16px_auto_32px]">
+      </div>
+      <div class="flex flex-col items-center gap-[24px] md:flex-row md:flex-wrap md:justify-center md:px-[60px] xl:px-[350px]">
+
+         <article class="w-[321px] h-[220px] lg:x-[281.25px] bg-[var(--background-secundary-color)] flex flex-col items-center justify-center text-center text-[var(--text-secundary-color)] py-[24px] px-[16px] rounded-[8px] gap-[24px]">
+          <header class="items-center justify-center flex">
+            
+              <img 
+                class="inline-block h-[80px] object-cover"
+                src="img/ícone-pacotes-nacionais.png"
+                alt="bussola jornada viagens icon"
+                />
+            
+          </header>
+          <footer class="items-center justify-center flex">
+            <h3 class="text-[28px] font-[var(--titles-weight)] text-[var(--text-primary-color)] leading-none">Pacotes Nacionais</h3>
+          </footer>
+         </article> 
+     
+         <article class="w-[321px] h-[220px] lg:x-[281.25px] bg-[var(--background-secundary-color)] flex flex-col items-center justify-center text-center text-[var(--text-secundary-color)] py-[24px] px-[16px] rounded-[8px] gap-[24px]">
+          <header class="items-center justify-center flex">
+          
+              <img 
+                class="inline-block h-[80px] object-cover"
+                src="img/ícone-pacotes-interacionais.png"
+                alt="bussola jornada viagens icon"
+                />
+       
+          </header>
+          <footer class="items-center justify-center flex">
+            <h3 class="text-[28px] font-[var(--titles-weight)] text-[var(--text-primary-color)] leading-none">Pacotes Internacionais</h3>
+          </footer>
+         </article> 
+    
+        <article class="w-[321px] h-[220px] lg:x-[281.25px] bg-[var(--background-secundary-color)] flex flex-col items-center justify-center text-center text-[var(--text-secundary-color)] py-[24px] px-[16px] rounded-[8px] gap-[24px]">
+          <header class="items-center justify-center flex">
+            
+              <img 
+                class="inline-block h-[80px] object-cover"
+                src="img/ícone-transfer.png"
+                alt="bussola jornada viagens icon"
+                />
+       
+          </header>
+          <footer class="items-center justify-center flex">
+            <h3 class="text-[28px] font-[var(--titles-weight)] text-[var(--text-primary-color)] leading-none">Transfer</h3>
+          </footer>
+         </article> 
+        <article class="w-[321px] h-[220px] lg:x-[281.25px] bg-[var(--background-secundary-color)] flex flex-col items-center justify-center text-center text-[var(--text-secundary-color)] py-[24px] px-[16px] rounded-[8px] gap-[24px]">
+          <header class="items-center justify-center flex">
+            
+              <img 
+                class="inline-block h-[80px] object-cover"
+                src="img/ícone-seguro-viagem.png"
+                alt="bussola jornada viagens icon"
+                />
+         
+          </header>
+          <footer class="items-center justify-center flex">
+            <h3 class="text-[28px] font-[var(--titles-weight)] text-[var(--text-primary-color)] leading-none">Seguro Viagem</h3>
+          </footer>
+         </article> 
+      </div>
+    </section>
+    <section id="destinos-populares">
+      <div class="mt-[88px] md:mt-[104px]">
+        <h2 class="text-[32px] font-[var(--titles-weight)]  m-0 text-center md:text-[32px]">Destinos populares</h2>
+        <hr class="w-[120px] h-[4px] bg-[var(--button-secundary-color)] border-none m-[16px_auto_32px]">
+      </div>
+      <div class="flex flex-col items-center gap-[24px] md:flex-row md:flex-wrap md:justify-center md:px-[60px] xl:px-[120px]">
+
+         <article class="w-[312px] h-[754px] md:w-[648px] md:h-[750px] lg:w-[588px] flex flex-col items-center justify-center text-center text-[var(--text-secundary-color)] py-[24px] md:px-[16px] rounded-[8px] gap-[24px]">
+          <header class="items-center justify-center flex">
+              <img 
+                class="inline-block w-full h-[360px] md:h-[452px]"
+                src="img/bg-card-tokio.jpg"
+                alt="bussola jornada viagens icon"
+                />            
+          </header>
+          <div class="flex flex-col justify-left">
+            <h2 class="text-[28px] mb-[24px] text-left font-[var(--titles-weight)] text-[var(--text-primary-color)] leading-none">Tokyo</h2>
+            <h4 class="text-[20px] font-normal text-[var(--text-primary-color)] text-left leading-[32px]">
+              Tóquio é uma cidade vibrante e cosmopolita, com seus templos históricos,
+              museus de arte moderna e arranha-céus icônicos. Não perca a chance de
+              mergulhar em sua atmosfera fascinante.
+            </h4>
+          </div>
+          <footer class="flex w-full items-center justify-center md:items-start md:justify-start">
+            <a href="#" class="inline-block w-[280px] h-[64px] text-[var(--text-secundary-color)] bg-[var(--button-secundary-color)] text-[20px] rounded-[16px] leading-[64px]">Ver detalhes</a>
+          </footer>
+         </article> 
+     
+         <article class="w-[321px] h-[754px] md:w-[648px] md:h-[750px] lg:w-[588px] flex flex-col items-center justify-center text-center text-[var(--text-secundary-color)] py-[24px] px-[16px] rounded-[8px] gap-[24px]">
+          <header class="items-center justify-center flex">          
+              <img 
+                class="inline-block w-full h-[360px] md:w-[648px] md:h-[452px] object-cover"
+                src="img/bg-card-osaka.jpg"
+                alt="bussola jornada viagens icon"
+                />       
+          </header>
+          <div class="flex flex-col justify-left">
+            <h2 class="text-[28px] mb-[24px] text-left font-[var(--titles-weight)] text-[var(--text-primary-color)] leading-none">Osaka</h2>
+            <h4 class="text-[20px] font-normal text-[var(--text-primary-color)] text-left leading-[32px]">
+              Osaka é uma cidade agitada e moderna no Japãos.
+              A cidade é famosa por sua gastronomia deliciosa e por ser um
+              excelente ponto de partida para explorar outras cidades japonesas próximas.
+            </h4>
+          </div>
+          <footer class="flex w-full items-center justify-center md:items-start md:justify-start">
+            <a href="#" class="inline-block w-[280px] h-[64px] text-[var(--text-secundary-color)] bg-[var(--button-secundary-color)] text-[20px] rounded-[16px] leading-[64px]">Ver detalhes</a>
+          </footer>
+         </article>   
+      </div>
+    </section>
+    <section id="condicoes-de-pagamento">
+      <div class="flex flex-col items-center mt-[88px] md:mt-[104px]">
+        <h2 class="text-[32px] font-[var(--titles-weight)] m-0 text-center w-[300px] md:w-full">Condições de Pagamento</h2>
+        <hr class="w-[120px] h-[4px] bg-[var(--button-secundary-color)] border-none m-[16px_auto_32px]">
+      </div>
+      <div class="md:h-[700px] flex flex-col items-center gap-[24px] md:flex-row md:flex-wrap md:justify-center md:px-[60px] xl:px-[120px]">
+
+        <article class="w-[312px] h-[736px] md:w-[768px] md:h-[706px] lg:w-auto lg:h-[460px] flex flex-col lg:flex-row lg:items-start items-center justify-center text-center text-[var(--text-secundary-color)] py-[24px] md:px-[16px] rounded-[8px] gap-[24px]">
+          <header class="flex flex-col w-full items-start justify-center lg:w-[385px]">  
+            <h2 class="text-[28px] mb-[24px] text-left font-[var(--titles-weight)] text-[var(--text-primary-color)] leading-none">
+              Parcelamento em <br> até 12x!
+            </h2>
+            <div class="flex flex-col justify-left">
+              <h4 class="text-[20px] text-[var(--text-primary-color)] text-left leading-[32px] align-middle">
+                Viaje pagando em até 12 parcelas no cartão,
+                à vista no crédito com 5% de desconto ou no Pix com 10% de desconto! 
+              </h4>
+            </div>
+          </header>
+          <footer class="flex flex-col w-full items-center justify-center gap-[24px]">
+            <div class="flex flex-row gap-[24px]">
+              <img 
+              class="hidden md:block inline-block w-[295px] h-[254px] lg:w-[384px] object-cover object-center"
+              src="img/pgto-malas.jpg"
+              alt="bussola jornada viagens icon"
+              />  
+              <img 
+              class="block md:hidden inline-block w-[144px] h-[254px] md:h-[452px] object-cover object-center"
+              src="img/pgto-malas-sm.jpg"
+              alt="bussola jornada viagens icon"
+              />  
+              <img 
+              class="inline-block w-[144px] md:w-[295px] h-[254px] lg:w-[384px] object-cover"
+              src="img/pgto-passaportes.jpg"
+              alt="bussola jornada viagens icon"
+              />  
+            </div>
+            <!-- imagem sao francisco md > -->
+            <img 
+              class="hidden md:block inline-block w-[648px] h-[182px] lg:w-[790px] object-cover"
+              src="img/pgto-saofrancisco.jpg"
+              alt="bussola jornada viagens icon"
+            />  
+            <!-- imagem sao francisco md < -->
+            <img 
+              class="block md:hidden inline-block w-[312px] h-[180px] object-cover"
+              src="img/pgto-saofrancisco-sm.jpg"
+              alt="bussola jornada viagens icon"
+            />  
+          </footer>
+         </article> 
+      </div>
+    </section>
+    <section id="depoimentos">
+        <div class="flex flex-col items-center mt-[88px] md:mt-[104px]">
+          <h2 class="text-[32px] font-[var(--titles-weight)] m-0 text-center w-[300px] md:w-full">Depoimentos</h2>
+          <hr class="w-[120px] h-[4px] bg-[var(--button-secundary-color)] border-none m-[16px_auto_32px]">
+      </div>
+      <div class="flex flex-col items-center px-[60px] gap-[32px] lg:flex-row lg:justify-center">
+        <article class="flex flex-col gap-[8px] items-start">
+          <header>
+            <p class="text-pretty">
+              A Jornada foi uma das melhores agências de viagens que eu já experimentei. 
+              O serviço ao cliente foi excepcional, e toda a equipe foi muito atenciosa e 
+              prestativa.
+            </p>
+          </header>
+          <footer class="flex flex-row gap-[24px] h-[84px]">
+            <img src="img/talite-avatar.png" alt="Talite Avatar"/>
+            <div class="text-[32px] lg:text-[20px]">
+              <h4>Talita Villas Boas</h4>
+              <span class="text-red-700">★</span>
+              <span class="text-red-700">★</span>
+              <span class="text-red-700">★</span>
+              <span class="text-red-700">★</span>
+              <span class="text-red-700">★</span>
+            </div>
+          </footer>
+        </article>
+        <article class="flex flex-col gap-[8px] items-start">
+          <header>
+            <p>
+              Recomendo fortemente a agência de viagens Jornada. Eles oferecem um serviço personalizado e de
+               alta qualidade que excedeu minhas expectativas em minha última viagem.
+            </p>
+          </header>
+          <footer class="flex flex-row gap-[24px] h-[84px]">
+            <img src="img/amari-avatar.png" alt="Amari Avatar"/>
+            <div class="text-[32px] lg:text-[20px]">
+              <h4>Amari Salin</h4>
+              <span class="text-red-700">★</span>
+              <span class="text-red-700">★</span>
+              <span class="text-red-700">★</span>
+              <span class="text-red-700">★</span>
+              <span class="text-red-700">★</span>
+            </div>
+          </footer>
+        </article>
+        <article class="flex flex-col gap-[8px]">
+          <header>
+            <p>
+              Minha viagem com a Jornada foi incrível! Recomendo muito a agência para quem busca 
+              uma experiência emocionante e personalizada.
+            </p>
+          </header>
+          <footer class="flex flex-row gap-[24px] h-[84px]">
+            <img src="img/lauro-avatar.png" alt="Lauro Avatar"/>
+            <div class="text-[32px] lg:text-[20px]">
+              <h4 >Lauro Mendes</h4>
+              <span class="text-red-700">★</span>
+              <span class="text-red-700">★</span>
+              <span class="text-red-700">★</span>
+              <span class="text-red-700">★</span>
+              <span class="text-red-700">★</span>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </section>
+  </body>
+  <footer>
+    <div class="w-full h-[600px] bg-[url(img/footer.jpg)] bg-cover"></div>
+    <section class="flex flex-col lg:flex-row items-center w-full h-[348px] md:h-[300px] lg:h-[232px] lg:gap-[300px] bg-[var(--background-tertiary-color)] px-[24px] md:px-[60px] lg:px-[120px]">
+      <div class="flex flex-col items-center lg:items-start gap-[8px]">
+        <a>
+          <img
+            class="block h-[40px]"
+            src="img/Logo-jornada-branca.png"
+            alt="jornada viagens text"
+          />
+        </a>
+        <h3 class="text-center text-white">
+          Horário de atendimento: 08h - 20h (Segunda a Sábado)
+        </h3>
+        <h3 class="text-center text-white">
+          Desenvolvido por Guilherme Martins. Projeto fictício sem fins comerciais.
+        </h3>
+      </div>
+      <div class="flex flex-col items-center justify-center">
+        <h4 class="text-white">Acesse nossas redes sociais</h4>
+      </div>
+    </section>
+  </footer>
+</html>
